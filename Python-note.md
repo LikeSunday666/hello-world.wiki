@@ -1,3 +1,15 @@
+```python
 # list:
 list = ['a','b','c','d'] #列表赋值
-
+print(list) #打印表格 #>> ['a','b','c','d'] 
+print(len(list)) #打印列表长度 #>> 4
+print(type(list)) #打印列表类型 #>> <class 'list'>
+print(list[3]) #打印list中第三个元素 #>> d
+print(list[-2]) #打印list中倒数第二个元素 #>> c
+print(list[0:4]) #打印list中0,1,2,3的元素 #>> ['a','b','c','d']
+print(list[1:3]) #打印list中1,2的元素 #>> ['b','c']
+print(list[1:]) #打印list中第一个及之后的元素 #>> ['b','c','d']
+print(list[:2]) #打印list中第二个以前的元素 #>> ['a','b']
+list.append('e') #新元素添加至list末尾
+print(list[4]) #打印list中第四个元素及新增元素 #>> e
+```
