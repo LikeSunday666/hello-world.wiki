@@ -21,4 +21,13 @@ print(dict['a'][0]) #>> 1
 dict['c']='e' #改变字典中的值
 dict['d']=1234 #>> 新增key与value，并在字典的最前面
 
+# for 
+for i in dict: 
+    dict[i][0] = abc #i依次读取dict中的key并且替换value中的第零个
+#一般使用在次数已知的loop情况，for i in range[3], 0,1,2共三次
+
+#while
+#使用在次数未知的loop情况
+
+    
 ```
