@@ -1,8 +1,12 @@
 ```python
+#运算符号
+%:余数运算，5%4=1,10%4=2
+
 #print
 print('') #换行
 print('asd', end='!') #不换行并加入感叹号,end默认换行
 print('asd', sep='+') #sep控制多个值之间的分隔符，默认是空格
+
 #list
 list = ['a','b','c','d'] #列表赋值
 print(list) #打印表格 #>> ['a','b','c','d'] 
@@ -14,12 +18,16 @@ print(list[0:4]) #打印list中0,1,2,3的元素 #>> ['a','b','c','d']
 print(list[1:3]) #打印list中1,2的元素 #>> ['b','c']
 print(list[1:]) #打印list中第一个及之后的元素 #>> ['b','c','d']
 print(list[:2]) #打印list中第二个以前的元素 #>> ['a','b']
-list.append('e') #新元素添加至list末尾
+list.append('e') #新元素添加至list末尾,且一次只能添加一个
 del list[0] #删除list第零个元素
 print(list[4]) #打印list中第四个元素及新增元素 #>> e
 list.extend(list2) #合并两个list
 list.sort()/list.sort(reverse=True) #列表排序：从小到大/从大到小
 sum(list) #求list中所有值的和
+num = [0,1,0,1,2]
+print(num.index(1))  # 数字1首先出现的索引位置是list[1]（索引位置从0开始）。
+print(num.index(2))  # 数字2首先出现的索引位置是list[4]。
+print(num[-1]) #>> 2
 
 #dictionary
 dict = ['a':[1,2,3],'b':1000,'c':'d'] #字典和列表的嵌套
@@ -46,7 +54,9 @@ import numpy as np #导入 numpy库，下面出现的 np 即 numpy库
 函数名：1. 名字最好能体现函数的功能，一般用小写字母和单下划线、数字等组合
        2. 不可与内置函数重名（内置函数不需要定义即可直接使用）
 def math(x):
-参数：根据函数功能，括号里可以有多个参数，也可以不带参数，命名规则与函数名相同，默认参数必须在位置参数之后，但可以改变,*:不定长参数
+参数：根据函数功能，括号里可以有多个参数，也可以不带参数，命名规则与函数名相同，默认参数必须在位置参数之后，但可以改变
+不定长参数: 参数以一个*号开头的代表着一个任意长度的元组(tuple)，可以接收连续一串参数，如1，2，3
+参数以两个*号开头的代表着一个字典，参数的形式是“key=value”，接受连续任意多个参数。
 规范：括号是英文括号，后面的冒号不能丢
     y = 3x + 5
 函数体：函数的执行过程，体现函数功能的语句，要缩进，一般是四个空格
@@ -61,5 +71,23 @@ return语句：后面可以接多种数据类型，如果函数不需要返回�
 #random
 引入随机模块
 random.choice()
-random.randin(10,50) #10-50中随机选数
+random.randint(10,50) #10-50中随机选整数
+
+#格式化字符
+%f,%d,%s分别代表float，integer和string
+print('asd%f,asd%d,asd%s'%(i,j,k)) #i,j,k分别为float，integer和string被代入所打印的字符串中,格式为：'%d %d' % (1, 2),%.1f表示保留一位小数
+print('asd{},asd{}'.format(a,b)) #a,b按顺序带入大括号中和字符串一块被打印出来，格式为：'string'.format(),且可以改变顺序：'string{1},string{0}'.format(a,b)'这时a与b的顺序根据调用而改变
+
+#python的取整函数：向上取整，向下取整，四舍五入取整
+import math #输入math模块
+math.ceil(2.3,2.6) #>> 都是3，向上取整 
+math.floor(2.3,2.6) #>> 都是2，向下取整 int()也可以向下取整
+round(2.3,2.6) #>> 2,3，四舍五入取整
+
+#多行注释：
+多行注释有两种快捷操作：1、在需要注释的多行代码块前后加一组三引号''' 2、选中代码后使用快捷键操作：Windows快捷键是ctrl+/，Mac为cmd+/，适用于本地编辑器）
+
+#try…except…
+try: #尝试以下代码，需缩进
+except ***（ValueError）: #除非报错***（ValueError）则运行以下代码，需缩进
 ```
