@@ -36,6 +36,7 @@ b = a[0] #>> b = 1
 print(dict['a'][0]) #>> 1
 dict['c']='e' #改变字典中的值
 dict['d']=1234 #>> 新增key与value，并在字典的最前面
+dict.items() #>> key，value pair成为一个list
 
 #for
 for i in dict: 
@@ -89,5 +90,26 @@ round(2.3,2.6) #>> 2,3，四舍五入取整
 
 #try…except…
 try: #尝试以下代码，需缩进
-except ***（ValueError）: #除非报错***（ValueError）则运行以下代码，需缩进
+except ***（ValueError）: 
+# 方法1：除非报错***（ValueError）则运行以下代码，需缩进
+# 方式2：将两个（或多个）异常放在一起，只要触发其中一个，就执行所包含的代码。
+# except(ZeroDivisionError,ValueError):
+#     print('你的输入有误，请重新输入！') 
+# 方式3：常规错误的基类，假设不想提供很精细的提示，可以用这个语句响应常规错误。
+# except Exception:
+#     print('你的输入有误，请重新输入！')
+
+#类的创建及初始化:
+class Capital:
+     name = 'james'
+     def say(self):     
+         print(self.name + '是中国人')
+ person = Chinese()
+ person.say() #>> james是中国人
+初始化方法：定义初始化方法的格式是def __init__(self)，是由init加左右两边的【双】下划线组成（ initialize “初始化”的缩写）。初始化方法的作用在于：当每个实例对象创建时，该方法内的代码无须调用就会自动运行。
+
+类的继承：class A(B): #A is subclass and B is superclass,所有实例都属于根类object，多层继承：子类创建的实例可调用所有层级父类的属性和方法。多重继承：一个类，可以同时继承多个类，语法为class A(B,C,D):。假设我们将“出生在江苏，定居在广东的人”设为一个类Yuesu，那么，它的创建语句则为class Yuesu(Yue,Su)括号里Yue和Su的顺序是有讲究的。和子类更相关的父类会放在更左侧。我认为“出生在江苏，定居在广东的人”在穿着和饮食等方面会更接近广东人，所以将 Yue 放在 Su 的左侧。所以，广东人创建的实例在调用属性和方法时，会先在左侧的父类中找，找不到才会去右侧的父类找。（可理解为“就近原则”）
+
+#pass: 表示'跳过'，不执行其他操作
+#函数isinstance()，可以用来判断某个实例是否属于某个类
 ```
