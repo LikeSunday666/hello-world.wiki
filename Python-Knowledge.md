@@ -76,8 +76,10 @@ random.randint(10,50) #10-50中随机选整数
 
 #格式化字符
 %f,%d,%s分别代表float，integer和string
-print('asd%f,asd%d,asd%s'%(i,j,k)) #i,j,k分别为float，integer和string被代入所打印的字符串中,格式为：'%d %d' % (1, 2),%.1f表示保留一位小数
-print('asd{},asd{}'.format(a,b)) #a,b按顺序带入大括号中和字符串一块被打印出来，格式为：'string'.format(),且可以改变顺序：'string{1},string{0}'.format(a,b)'这时a与b的顺序根据调用而改变
+print('asd%f,asd%d,asd%s'%(i,j,k)) #i,j,k分别为float，integer和string被代入所打印的字符串中,格式为：'%d %d' % (1, 2),%.1f表示  
+保留一位小数
+print('asd{},asd{}'.format(a,b)) #a,b按顺序带入大括号中和字符串一块被打印出来，格式为：'string'.format(),且可以改变顺 
+  序：'string{1},string{0}'.format(a,b)'这时a与b的顺序根据调用而改变
 
 #python的取整函数：向上取整，向下取整，四舍五入取整
 import math #输入math模块
@@ -86,7 +88,8 @@ math.floor(2.3,2.6) #>> 都是2，向下取整 int()也可以向下取整
 round(2.3,2.6) #>> 2,3，四舍五入取整
 
 #多行注释：
-多行注释有两种快捷操作：1、在需要注释的多行代码块前后加一组三引号''' 2、选中代码后使用快捷键操作：Windows快捷键是ctrl+/，Mac为cmd+/，适用于本地编辑器）
+多行注释有两种快捷操作：1、在需要注释的多行代码块前后加一组三引号''' 2、选中代码后使用快捷键操作：Windows快捷键是ctrl+/，Mac为 
+ cmd+/，适用于本地编辑器）
 
 #try…except…
 try: #尝试以下代码，需缩进
@@ -106,9 +109,14 @@ class Capital:
          print(self.name + '是中国人')
  person = Chinese()
  person.say() #>> james是中国人
-初始化方法：定义初始化方法的格式是def __init__(self)，是由init加左右两边的【双】下划线组成（ initialize “初始化”的缩写）。初始化方法的作用在于：当每个实例对象创建时，该方法内的代码无须调用就会自动运行。
+初始化方法：定义初始化方法的格式是def __init__(self)，是由init加左右两边的【双】下划线组成（ initialize “初始化”的缩写）。初始化方 
+ 法的作用在于：当每个实例对象创建时，该方法内的代码无须调用就会自动运行。
 
-类的继承：class A(B): #A is subclass and B is superclass,所有实例都属于根类object，多层继承：子类创建的实例可调用所有层级父类的属性和方法。多重继承：一个类，可以同时继承多个类，语法为class A(B,C,D):。假设我们将“出生在江苏，定居在广东的人”设为一个类Yuesu，那么，它的创建语句则为class Yuesu(Yue,Su)括号里Yue和Su的顺序是有讲究的。和子类更相关的父类会放在更左侧。我认为“出生在江苏，定居在广东的人”在穿着和饮食等方面会更接近广东人，所以将 Yue 放在 Su 的左侧。所以，广东人创建的实例在调用属性和方法时，会先在左侧的父类中找，找不到才会去右侧的父类找。（可理解为“就近原则”）
+类的继承：class A(B): #A is subclass and B is superclass,所有实例都属于根类object，多层继承：子类创建的实例可调用所有层级父类的属 
+ 性和方法。多重继承：一个类，可以同时继承多个类，语法为class A(B,C,D):。假设我们将“出生在江苏，定居在广东的人”设为一个类Yuesu，那 
+ 么，它的创建语句则为class Yuesu(Yue,Su)括号里Yue和Su的顺序是有讲究的。和子类更相关的父类会放在更左侧。我认为“出生在江苏，定居在广东 
+ 的人”在穿着和饮食等方面会更接近广东人，所以将 Yue 放在 Su 的左侧。所以，广东人创建的实例在调用属性和方法时，会先在左侧的父类中找，找 
+ 不到才会去右侧的父类找。（可理解为“就近原则”）
 
 #__str__(self):只要在类中定义了__str__(self)方法，那么当使用print打印实例对象的时候，就会直接打印出在这个方法中return的数据
 book1 = Book(...)
@@ -116,4 +124,27 @@ print(book1) # 直接打印对象即可，不能写成print(book1.__str__())
 
 #pass: 表示'跳过'，不执行其他操作
 #函数isinstance()，可以用来判断某个实例是否属于某个类
+
+#encode() 编码 & decode() 解码
+'你想编码的内容'.encode('你使用的编码表')
+(b)'你想解码的内容'.decode('你使用的编码表')
+#所谓的编码，其实本质就是把str（字符串）类型的数据，利用不同的编码表，转换成bytes（字节）类型的数据。
+```
+![编码表](https://res.pandateacher.com/L-15-10-201911515453.png)
+
+```python
+#将人类语言编码后得到的结果，有一个相同之处，就是最前面都有一个字母b，比如b'\xce\xe2\xb7\xe3'，这代表它是bytes（字节）类型的数据。
+print(type('啦啦')) #>> <class 'str'>
+print(type(b'\xce\xe2\xb7\xe3') #>> <class 'bytes'>
+#\x是分隔符，用来分隔一个字节和另一个字节。网址里面有好多的%，它们也是分隔符，替换了Python中的\x
+
+#文件读写：
+文件读取：开——读——关，Windows系统里，常用\来表示绝对路径，/来表示相对路径：open('C:\\Users\\Ted\\Desktop\\test\\abc.txt')   
+#将'\'替换成'\\' open(r'C:\Users\Ted\Desktop\test\abc.txt') #在路径前加上字母r
+open()函数里面有三个参数:file1 = open('/Users/Ted/Desktop/test/abc.txt','r',encoding='utf-8')
+    1. 路径：'/Users/Ted/Desktop/test/abc.txt'
+    2. 'r'：字符串 'r'，表示 read，表示我们以读的模式打开了这个文件，除了'r',其他还有'w'(写入)，'a'(追加)等模式。
+    3. encoding='utf-8'：表示的是返回的数据采用何种编码，一般采用utf-8或者gbk
+文件写入：开——写——关：file1 = open('/Users/Ted/Desktop/test/abc.txt', 'w',encoding='utf-8')，**'w'**写入模式会给你暴力清空掉文  
+件，然后再给你写入。如果你只想增加东西，而不想完全覆盖掉原文件的话，就要使用**'a'**模式，表示append，你学过，它是追加的意思
 ```
