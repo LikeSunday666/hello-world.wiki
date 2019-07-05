@@ -2,7 +2,6 @@
 * Python
 * * [Python Knowledge](https://github.com/LikeSunday666/hello-world/wiki/Python-knowledge)
 * * [Python Understanding](https://github.com/LikeSunday666/hello-world/wiki/Python-understanding)
-* * [计算机编码基础] 
-
+* * [计算机编码基础](https://github.com/LikeSunday666/hello-world/wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BC%96%E7%A0%81%E5%9F%BA%E7%A1%80)
 
 
