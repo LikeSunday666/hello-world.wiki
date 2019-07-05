@@ -147,4 +147,20 @@ open()函数里面有三个参数:file1 = open('/Users/Ted/Desktop/test/abc.txt'
     3. encoding='utf-8'：表示的是返回的数据采用何种编码，一般采用utf-8或者gbk
 文件写入：开——写——关：file1 = open('/Users/Ted/Desktop/test/abc.txt', 'w',encoding='utf-8')，**'w'**写入模式会给你暴力清空掉文  
 件，然后再给你写入。如果你只想增加东西，而不想完全覆盖掉原文件的话，就要使用**'a'**模式，表示append，你学过，它是追加的意思
+two hints：1.write()函数写入文本文件的也是字符串类型。2.在'w'和'a'模式下，如果你打开的文件不存在，那么open()函数会自动帮你创建一个  
+```
+[open():](https://res.pandateacher.com/L-15-25-201911515955.png)
+
+```python
+# with用法：with open('abc.txt','a') as file1 #无需close()
+# 按行读取：realines() #每一行数据会被存为list中的一个值，可以被遍历
+# split()来把字符串分开，它会按空格把字符串里面的内容分开
+# join():a=['c','a','t']
+b=''
+print(b.join(a)) #>> cat
+c='-'
+print(c.join(a)) #>> c-a-t
+
+
+
 ```
