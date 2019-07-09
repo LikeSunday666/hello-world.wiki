@@ -6,6 +6,15 @@
 print('') #换行
 print('asd', end='!') #不换行并加入感叹号,end默认换行
 print('asd', sep='+') #sep控制多个值之间的分隔符，默认是空格
+end ='\n' #默认换行 end = ''#参数为空则不换行
+'\r' #回到到当前开头
+ljust(width,fillchar(默认空格)) #当新一行的字符长度没有上一行的长时，需要用空格覆盖之前过长的字符串
+用法：
+import time
+for i in range(10):
+    time.sleep(0.4)
+    print('\r',str('asd{}'.format(i)).ljust(2),end='')
+#>> 同行倒计时
 
 #list
 list = ['a','b','c','d'] #列表赋值
