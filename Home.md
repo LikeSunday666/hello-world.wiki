@@ -8,4 +8,4 @@
     * [smtplib&email模块](https://github.com/LikeSunday666/hello-world/wiki/smtplib&email%E6%A8%A1%E5%9D%97)
     * [csv模块](https://github.com/LikeSunday666/hello-world/wiki/csv%E6%A8%A1%E5%9D%97)
   * 编程思维之产品思维
-  * [python爬虫](https://github.com/LikeSunday666/hello-world/wiki/_new)
+  * [Python爬虫](https://github.com/LikeSunday666/hello-world/wiki/Python%E7%88%AC%E8%99%AB)
