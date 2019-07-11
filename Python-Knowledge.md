@@ -46,6 +46,15 @@ print(dict['a'][0]) #>> 1
 dict['c']='e' #改变字典中的值
 dict['d']=1234 #>> 新增key与value，并在字典的最前面
 dict.items() #>> key，value pair成为一个list
+# 直接读取dic的值而不用先读键再读值
+for value in DictName.values():
+# value的名字可以自行另取
+# DictName是要遍历的字典的名称
+# .values():是固定的用法
+# 同时读取dic的键与值
+for k,v in DictName.items():
+#遍历字典的键值对，k对应键，v对应值
+#k,v 的名字可以自己取，DictName是字典名
 
 #for
 for i in dict: 
