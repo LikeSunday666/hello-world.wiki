@@ -11,7 +11,7 @@ with open ('文件名.csv', newline = '', encoding = 'utf-8') as file:
         print(row)
 3. 文件写入：
 with open ('文件名.csv'，'w(直接覆盖）/a(额外添加)', newline = '') as file:
-    writer = csv.write(file)
+    writer = csv.writer(file)
     writer.writerow([1,2,3,4])
 
 
