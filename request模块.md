@@ -15,6 +15,7 @@ res.status_code #响应状态码，200表示服务器同意了请求并返回了
 ![](https://res.pandateacher.com/CLeWOrD_cLenfWDnvN64aUYuqaAwOrD_z3n5GnHwtJkMEULI.png)
 ```python
 response.content #将Response对象的内容以二进制数据的形式返回,适用于图片、音频、视频的下载
+response.text #把Response对象的内容以字符串的形式返回，适用于文字、网页源代码的下载
 reponse.encoding = 'utf-8' #首先，目标数据本身是什么编码是未知的。用requests.get()发送请求后，  
 # 我们会取得一个Response对象，其中，requests库会对数据的编码类型做出自己的判断。但是！这个判断有可能准确，也可能不准确
 ```
