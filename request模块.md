@@ -6,5 +6,13 @@ res = requests.get('https://localprod.pandateacher.com/python-manuscript/crawler
 print(type(res))
 #显示为request.models.Response,res是一个Response对象
 #Response对象的四个常用属性：
-![](https://res.pandateacher.com/crawler-l0-17-1-2019110.png)
+```
+![Response](https://res.pandateacher.com/crawler-l0-17-1-2019110.png)
+```python
+res.status_code #响应状态码，200表示服务器同意了请求并返回了数据
+#常见响应状态码：
+```
+![](https://res.pandateacher.com/CLeWOrD_cLenfWDnvN64aUYuqaAwOrD_z3n5GnHwtJkMEULI.png)
+```python
+response.content #将Response对象的内容以二进制数据的形式返回
 ```
