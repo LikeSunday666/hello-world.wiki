@@ -1,6 +1,6 @@
 # 0-Programming Language
 * Python
-  * [Python Basic Knowledge](https://github.com/LikeSunday666/hello-world/wiki/Python-Basic-Knowledge）
+  * [Python Basic Knowledge](https://github.com/LikeSunday666/hello-world/wiki/Python-Basic-Knowledge)
   * [Python Understanding](https://github.com/LikeSunday666/hello-world/wiki/Python-understanding)
   * [计算机编码基础](https://github.com/LikeSunday666/hello-world/wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BC%96%E7%A0%81%E5%9F%BA%E7%A1%80)
   * [模块学习](https://res.pandateacher.com/2019-01-19-18-40-21-2019119184022.png)     
