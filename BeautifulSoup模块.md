@@ -32,3 +32,4 @@ Tag对象三种常用的属性及方法：
 ```
 ![](https://res.pandateacher.com/crawler-l2-10-2-2019111.png)
 ![](https://res.pandateacher.com/crawler-l2-11-2-2019111.png)
+![](https://res.pandateacher.com/crawler-l2-12-2-2019111.png)
