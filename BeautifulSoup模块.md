@@ -31,3 +31,4 @@ Tag对象三种常用的属性及方法：
 3. Tag['属性名']: 输入参数：属性名，可以提取这个属性的值
 ```
 ![](https://res.pandateacher.com/crawler-l2-10-2-2019111.png)
+![](https://res.pandateacher.com/crawler-l2-11-2-2019111.png)
