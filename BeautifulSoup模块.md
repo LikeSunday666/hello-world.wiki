@@ -18,7 +18,7 @@ find()与find_all()：
 soup = find('div',class_= 'books')
 # 这里有一个下划线，是为了和python语法中的类 class区分，避免程序冲突
 # soup的类型是bs4.element.Tag ！！！Tag对象！！！
-soup = fnind_all('div',class_= 'books')
+soup = find_all('div',class_= 'books')
 # soup的类型是bs4.element.ResultSet,表示为一个列表
 # 括号中的参数：标签和属性可以任选其一，也可以两个一起使用，这取决于我们要在网页中提取的内容
 # 使用find_all找到数据集后可以使用for loop来读取单个标签下的数据，但是其中的数据都在tag中，于是使用Tag对象
