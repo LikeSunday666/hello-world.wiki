@@ -40,4 +40,5 @@ for item in items:                      # 遍历列表items
     title = item.find(class_='title')     #  在列表中的每个元素里，匹配属性class_='title'提取出数据
     brief = item.find(class_='info')      # 在列表中的每个元素里，匹配属性class_='info'提取出数据
     print(kind.text,'\n',title.text,'\n',title['href'],'\n',brief.text) # 打印书籍的类型、名字、链接和简介的文字
+# 我们在用text获取纯文本时，获取的是该标签内的所有纯文本信息，不论是直接在这个标签内，还是在它的子标签内
 ```
