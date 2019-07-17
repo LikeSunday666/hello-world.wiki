@@ -18,4 +18,12 @@ response.content #将Response对象的内容以二进制数据的形式返回,�
 response.text #把Response对象的内容以字符串的形式返回，适用于文字、网页源代码的下载
 response.encoding = 'utf-8' #首先，目标数据本身是什么编码是未知的。用requests.get()发送请求后，  
 # 我们会取得一个Response对象，其中，requests库会对数据的编码类型做出自己的判断。但是！这个判断有可能准确，也可能不准确
+
+json: 网页inspect > Network (记录浏览器的所有请求) > XHR (一种不借助刷新网页即可传输数据的对象) > json (XHR中一种有组织的存储大量内容的数据，可以和列表以及字典相互转化）
+# 我们总是可以将json格式的数据，转换成正常的列表/字典，也可以将列表/字典，转换成json
+# 使用方法：
+import requests
+r = requests.get('url...')
+print(r.json())
+
 ```
