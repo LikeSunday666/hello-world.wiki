@@ -26,4 +26,18 @@ import requests
 r = requests.get('url...')
 print(r.json())
 
+# 如何在XHR中找到想要爬取的信息：
+```
+![](https://res.pandateacher.com/crawler-l4-11-201919.png)
+
+```python
+# 如何带参数请求数据：
+# 将Query String Parametres里的内容，直接复制下来，封装为一个字典，传递给params。只是有一点要特别注意：要给他们打引号，让它们变字符串,并且以逗号隔开
+
+# 修改Requests Headers:如果我们想告知服务器，我们不是爬虫是一个正常的浏览器，就要去修改user-agent，只需封装一个字典
+url = '....'
+headers = {'user-agent':'my-app/0.0.1'}
+res = requests.get(url, headers = headers)
+
+
 ```
