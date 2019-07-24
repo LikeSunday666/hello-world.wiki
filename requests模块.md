@@ -36,7 +36,7 @@ print(r.json())
 
 # 修改Requests Headers:如果我们想告知服务器，我们不是爬虫是一个正常的浏览器，就要去修改user-agent，只需封装一个字典
 url = '....'
-headers = {'user-agent':'my-app/0.0.1'}
+headers = {'user-agent':'my-app/0.0.1'} #使用header是默认的习惯
 res = requests.get(url, headers = headers)
 
 
