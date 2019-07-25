@@ -4,6 +4,9 @@ import csv
 1. 初览csv：
 for i in dir(csv):
     print(i) #用dir()函数看看它里面有什么东西
+csv_file=open('articles.csv','w',newline='',encoding='utf-8')
+writer = csv.writer(csv_file)
+csv_file.close() #>> 最普通的写入方法，需要打开文件并关闭
 2. 文件读取：
 with open ('文件名.csv', newline = '', encoding = 'utf-8') as file:
     content = csv.reader(file)
