@@ -14,3 +14,5 @@
 
 ![](https://res.pandateacher.com/2019-01-14-11-04-09.png)
 #判断所要爬取的信息是否能够在html file中直接爬取到(使用第一条路径BeautifulSoup查找),首先查看inspect->network->all中的刷新后的第一个文件(即html文件)，preview查看所需信息是否在html文件中，要是在的话可直接get html所在link，不然就走第二条路径,inspect->network->XHR然后使用json来转换数据类型抓取和保存。
+
+#使用csv来建立新文档的时候，有两种方法写入，第一种是先打开在关闭，open(),clse(),另一种是with open，各有优点，当要写入的内容处在后面的loop中的时候，使用第一种方法一面文档在进行loop时已经自动关闭了，其余情况使用第二种方法，可以免得忘记关闭文档。
