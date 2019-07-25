@@ -64,7 +64,7 @@ for i in [1,2,3]: #遍历列表
 for range(3): #遍历range()函数
 
 #while
-使用在次数未知的loop情况
+使用在次数未知的loop情况，使用break跳出循环，使用continue跳回循环开头并开始下一轮循环
 
 #库
 import numpy as np #导入 numpy库，下面出现的 np 即 numpy库 
