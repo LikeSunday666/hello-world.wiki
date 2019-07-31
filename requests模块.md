@@ -20,6 +20,7 @@ response.encoding = 'utf-8' #首先，目标数据本身是什么编码是未知
 # 我们会取得一个Response对象，其中，requests库会对数据的编码类型做出自己的判断。但是！这个判断有可能准确，也可能不准确
 
 json: 网页inspect > Network (记录浏览器的所有请求) > XHR (一种不借助刷新网页即可传输数据的对象) > json (XHR中一种有组织的存储大量内容的数据，可以和列表以及字典相互转化）
+# json是一种特殊的字符串，这种字符串特殊在它的写法——它是用列表/字典的语法写成的 '[1,2,3,]'
 # 我们总是可以将json格式的数据，转换成正常的列表/字典，也可以将列表/字典，转换成json
 # 使用方法：
 import requests
@@ -46,16 +47,26 @@ requests.get()的区别是，get中的参数会显示在url中，而我们不想
 url1 = ''
 header = {'':''}
 data = { '':''}
-login_in = requests.post(url1, headers = header, data = data)
+login_in = requests.post(url1, headers = header, data = data) #>>发起登录请求
 cookies = login_in.cookies # 从login_in对象中取得cookies
 url2 = ''
 header2 = {'':''}
 data2 = {'':''}
 comment = requests.post(url2, headers = header2, data = data2, cookies  = cookies)
-#带有header，data(参数),以及cookies来post
+#带有header，data(参数),以及cookies来post，发起评论请求
 #登录的cookies其实包含了很多名称和值，真正能帮助我们发表评论的cookies，只是取了登录cookies中某一小段值而已。  
 #所以登录的cookies和评论成功后，你在【wp-comments-post.php】里的headers面板中看到的cookies是不一致的。#
 
 #sessions:会话为打开浏览器到关闭浏览器的过程，其中服务器用session负责记录用户会话的信息，cookies会包含session信息，使得  
-用户登录后之前加入购物车的物品信息得以保留，
+用户登录后之前加入购物车的物品信息得以保留
+import requests
+session = requests.session()
+session.post(url, headers = headers, data = data)
+print(type(session.cookies)) #>> <class 'requests.cookes.RequestsCookieJar'>, session.cookies就是登陆的cookies
+print(session.cookies) #>> cookies值有点像字典和列表
+#如何保留登录状态，将包含登录信息的cookies存入本地txt：
+```
+![](https://res.pandateacher.com/crawler-l8-20-2019111.png)
+```python
+
 ```
