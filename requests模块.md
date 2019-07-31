@@ -75,4 +75,10 @@ cookies_dict = requests.utils.dict_from_cookiejar(session.cookies)
 cookies_str = json.dumps(cookies_dict)
 with open('cookies.txt','w') as file:
     file.write(cookies_str)
+
+#读取cookies，和存储cookies相反，现将.txt中的字符串使用json模块转成字典，然后转成cookies格式
+cookies_txt = open('cookies.txt', 'r') 
+cookies_dict = json.loads(cookies_txt.read())
+cookies = requests.utils.cookiejar_from_dict(cookies_dict)
+session.cookies = cookies
 ```
