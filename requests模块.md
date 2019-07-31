@@ -64,9 +64,15 @@ session = requests.session()
 session.post(url, headers = headers, data = data)
 print(type(session.cookies)) #>> <class 'requests.cookes.RequestsCookieJar'>, session.cookies就是登陆的cookies
 print(session.cookies) #>> cookies值有点像字典和列表
-#如何保留登录状态，将包含登录信息的cookies存入本地txt：
+#如何保留登录状态，将包含登录信息的cookies存入本地txt：cookies转成字典，使用json模块转成字符串写入.txt
 ```
 ![](https://res.pandateacher.com/crawler-l8-20-2019111.png)
 ```python
-
+import requests, json
+session = requests.session()
+session.post(url, headers = headers, data = data)
+cookies_dict = requests.utils.dict_from_cookiejar(session.cookies)
+cookies_str = json.dumps(cookies_dict)
+with open('cookies.txt','w') as file:
+    file.write(cookies_str)
 ```
