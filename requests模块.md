@@ -40,5 +40,22 @@ url = '....'
 headers = {'user-agent':'my-app/0.0.1'} #使用header是默认的习惯
 res = requests.get(url, headers = headers)
 
+# 当涉及到登录是，需要有cookies（服务器发出的带有账号密码的信息并被存在本地中）,使用requests.post(), 和  
+requests.get()的区别是，get中的参数会显示在url中，而我们不想显示我们的账号及密码，所以使用post，参数为data而不是params
+# 提取cookies:
+url1 = ''
+header = {'':''}
+data = { '':''}
+login_in = requests.post(url1, headers = header, data = data)
+cookies = login_in.cookies # 从login_in对象中取得cookies
+url2 = ''
+header2 = {'':''}
+data2 = {'':''}
+comment = requests.post(url2, headers = header2, data = data2, cookies  = cookies)
+#带有header，data(参数),以及cookies来post
+#登录的cookies其实包含了很多名称和值，真正能帮助我们发表评论的cookies，只是取了登录cookies中某一小段值而已。  
+#所以登录的cookies和评论成功后，你在【wp-comments-post.php】里的headers面板中看到的cookies是不一致的。#
 
+#sessions:会话为打开浏览器到关闭浏览器的过程，其中服务器用session负责记录用户会话的信息，cookies会包含session信息，使得  
+用户登录后之前加入购物车的物品信息得以保留，
 ```
