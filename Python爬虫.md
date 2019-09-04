@@ -4,3 +4,4 @@
 # Network的功能是：记录在当前页面上发生的所有请求。
 ```
 ![](https://res.pandateacher.com/crawler-l3-9-201914.png)
+
