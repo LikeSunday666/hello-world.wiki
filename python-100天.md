@@ -22,26 +22,26 @@ range(1, 100, 2)可以产生一个1到99的奇数序列，其中的2是步长，
 str1 = 'hello, world!'
 print(str1.capitalize())  # Hello, world!
 print(str1.upper())  # HELLO, WORLD!
-# 从字符串中查找子串所在位置
+从字符串中查找子串所在位置
 print(str1.find('or'))  # 8
 print(str1.find('shit'))  # -1
 print(str1.startswith('He'))  # False
 print(str1.startswith('hel'))  # True
-# 检查字符串是否以指定的字符串结尾
+检查字符串是否以指定的字符串结尾
 print(str1.endswith('!'))  # True
-# 将字符串以指定的宽度靠右放置左侧填充指定的字符
+将字符串以指定的宽度靠右放置左侧填充指定的字符
 print(str1.rjust(50, ' '))
 
 str2 = '123asd'
-# 检查字符串是否由数字构成
+检查字符串是否由数字构成
 print(str2.isdigit())  # False
-# 检查字符串是否以字母构成
+检查字符串是否以字母构成
 print(str2.isalpha())  # False
-# 检查字符串是否以数字和字母构成
+检查字符串是否以数字和字母构成
 print(str2.isalnum())  # True
 
 str3 = '     aaaaaaa   '
-# 获得字符串修剪左右两侧空格的拷贝
+获得字符串修剪左右两侧空格的拷贝
 print(str3.strip()) #aaa
 
 
@@ -49,21 +49,21 @@ list2 = ['hello'] * 5
 print(list2) #['hello', 'hello', 'hello', 'hello', 'hello']
 list1.insert(1, 400) #在第一位插入400
 
-# 可以通过完整切片操作来复制列表
+可以通过完整切片操作来复制列表
 fruits3 = fruits[:]
-# 可以通过反向切片操作来获得倒转后的列表的拷贝
+可以通过反向切片操作来获得倒转后的列表的拷贝
 fruits5 = fruits[::-1]
-# 首字母大写
+首字母大写
 fruit.title()
 
 list1 = ['orange', 'apple', 'zoo', 'internationalization', 'blueberry']
 list2 = sorted(list1)
-# sorted函数返回列表排序后的拷贝不会修改传入的列表
-# 函数的设计就应该像sorted函数一样尽可能不产生副作用
+sorted函数返回列表排序后的拷贝不会修改传入的列表
+函数的设计就应该像sorted函数一样尽可能不产生副作用
 list3 = sorted(list1, reverse=True)
-# 通过key关键字参数指定根据字符串长度进行排序而不是默认的字母表顺序
+通过key关键字参数指定根据字符串长度进行排序而不是默认的字母表顺序
 list4 = sorted(list1, key=len)
-# 给列表对象发出排序消息直接在列表对象上进行排序
+给列表对象发出排序消息直接在列表对象上进行排序
 list1.sort(reverse=True)
 
 使用列表的生成式语法来创建列表:
@@ -96,3 +96,11 @@ Python 的元组与列表类似，不同之处在于元组的元素不能修改�
 组合到一起就形成了一个元组，所以它和列表一样可以保存多条数据。
 
 Python中的集合跟数学上的集合是一致的，不允许有重复元素，而且可以进行交集、并集、差集等运算。
+
+8th day
+类的创建：
+```python
+class student(object):
+    def __initial__
+```
+   
