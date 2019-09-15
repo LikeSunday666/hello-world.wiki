@@ -101,6 +101,20 @@ Python中的集合跟数学上的集合是一致的，不允许有重复元素�
 类的创建：
 ```python
 class student(object):
-    def __initial__
+# __init__是一个特殊方法用于在创建对象时进行初始化操作
+# 通过这个方法我们可以为学生对象绑定name和age两个属性
+    def __initial__(self,name,age):
+        self.name = name
+        self.age = age
+#方法：学习
+    def study(self,course_name):
+        print('%s正在学习%s'%(self.name,course_name)
+#方法：看电影
+    def watch_movie(self):
+        if self.age <18:
+            print('观看熊出没')
+        else:
+            print('观看岛国电影')
+
 ```
    
