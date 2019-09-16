@@ -136,4 +136,8 @@ class Person(object):
     @age.setter
     def age(self, age):
         self._age = age
+
+__slots__限定类的属性
+# 限定Person对象只能绑定_name, _age和_gender属性
+__slots__ = ('_name', '_age', '_gender')
 ```
