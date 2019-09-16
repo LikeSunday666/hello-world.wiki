@@ -97,7 +97,7 @@ Python 的元组与列表类似，不同之处在于元组的元素不能修改�
 
 Python中的集合跟数学上的集合是一致的，不允许有重复元素，而且可以进行交集、并集、差集等运算。
 
-8th day
+8th day:
 类的创建：
 ```python
 class student(object):
@@ -115,6 +115,25 @@ class student(object):
             print('观看熊出没')
         else:
             print('观看岛国电影')
-
 ```
-   
+9th day: 
+面向对象编程进阶，当类的属性不公开时可用_+name来表示该属性受保护，如果需要  
+访问可使用@property包装器来包装getter和setter方法：
+```python
+class Person(object):
+    def __init__(self, name, age):
+        self._name = name
+        self._age = age
+    # 访问器 - getter方法
+    @property
+    def name(self):
+        return self._name
+    # 访问器 - getter方法
+    @property
+    def age(self):
+        return self._age
+    # 修改器 - setter方法
+    @age.setter
+    def age(self, age):
+        self._age = age
+```
