@@ -118,7 +118,9 @@ class student(object):
 ```
 9th day: 
 面向对象编程进阶，当类的属性不公开时可用_+name来表示该属性受保护，如果需要  
-访问可使用@property包装器来包装getter和setter方法：
+访问可使用@property包装器来包装getter和setter方法：此时直接调用._properties不可取
+只能调用@property下的method来return该property的值，同理要修改该propert的值时，也
+需要调用@property.setter下的method来修改
 ```python
 class Person(object):
     def __init__(self, name, age):
@@ -140,4 +142,5 @@ class Person(object):
 __slots__限定类的属性
 # 限定Person对象只能绑定_name, _age和_gender属性
 __slots__ = ('_name', '_age', '_gender')
+只对当前类的对象生效，对子类并不起任何作用。
 ```
