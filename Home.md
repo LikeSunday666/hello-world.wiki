@@ -13,5 +13,5 @@
   * [python 100天](https://github.com/LikeSunday666/hello-world/wiki/python-100%E5%A4%A9)
 
 * Matlab
-  * 
+  * [Matlab Basics](https://github.com/LikeSunday666/hello-world/wiki/Matlab-basics)
 
