@@ -96,5 +96,7 @@ pinv(a)*a --> eye(3)
 
 #vectoriation 
 
+#Load file
+load('xxx.mat'); %load file that save as matlab matrix
 
 ```
