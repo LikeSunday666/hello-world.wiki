@@ -22,4 +22,16 @@ with tf.Session() as session:                    # Create a session and print th
     session.run(init)                            # Initializes the variables
     print(session.run(loss))                     # Prints the loss
 
+x = tf.placeholder(tf.float32, name = "x")   # placeholder that can be used to feed values later 
+with tf.Session() as sess:
+    sess.run(x+1, feed_dict{x,: "input number"})
+
+tf.nn.sigmoid_cross_entropy_with_logits(logits = ...,  labels = ...) 
+# Your code should input z, compute the sigmoid (to get a) and then compute the cross entropy cost JJ.  
+# All this can be done using one call to tf.nn.sigmoid_cross_entropy_with_logits, which computes
+# −1m∑i=1/m(y(i)logσ(z[2](i))+(1−y(i))log(1−σ(z[2](i)))
+# logits -- vector containing z, output of the last linear unit (before the final sigmoid activation)
+# labels -- vector of labels y (1 or 0) 
+
+
 ```
