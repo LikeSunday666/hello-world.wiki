@@ -33,5 +33,6 @@ tf.nn.sigmoid_cross_entropy_with_logits(logits = ...,  labels = ...)
 # logits -- vector containing z, output of the last linear unit (before the final sigmoid activation)
 # labels -- vector of labels y (1 or 0) 
 
-
+tf.one_hot(labels, depth, axis) 
+# convert y labels from 0,1,2,3,4 to vector [1,0,0,0,0], [0,1,0,0,0]...
 ```
