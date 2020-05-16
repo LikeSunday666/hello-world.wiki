@@ -22,7 +22,7 @@ with tf.Session() as session:                    # Create a session and print th
     session.run(init)                            # Initializes the variables
     print(session.run(loss))                     # Prints the loss
 
-x = tf.placeholder(tf.float32, name = "x")   # placeholder that can be used to feed values later 
+x = tf.placeholder(tf.float32, shape = (...,...), name = "x")   # placeholder that can be used to feed values later 
 with tf.Session() as sess:
     sess.run(x+1, feed_dict{x,: "input number"})
 
@@ -35,4 +35,11 @@ tf.nn.sigmoid_cross_entropy_with_logits(logits = ...,  labels = ...)
 
 tf.one_hot(labels, depth, axis) 
 # convert y labels from 0,1,2,3,4 to vector [1,0,0,0,0], [0,1,0,0,0]...
+
+W1 = tf.get_variable("W1", [25,12288], initializer = tf.contrib.layers.xavier_initializer(seed = 1))
+b1 = tf.get_variable("b1", [25,1], initializer = tf.zeros_initializer())
+#initilize parameters from tensorflow
+
+tf.reduce_mean(tf.nn.softmax_cross_entropy_with_logits(logits = ..., labels = ...))
+#compute cost, note logits and labels are (num examples x num labels) needs to be transposed
 ```
